@@ -1,0 +1,4 @@
+body { background: #ffffff; }
+#chatWindow .user { text-align: right; }
+#chatWindow .assistant { text-align: left; }
+.session-item { cursor: pointer; }
